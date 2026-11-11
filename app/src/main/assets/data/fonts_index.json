@@ -1,0 +1,116 @@
+[
+ {
+  "file": "poppins_regular",
+  "category": "sans",
+  "name": "Poppins",
+  "licenseDir": "poppins"
+ },
+ {
+  "file": "poppins_bold",
+  "category": "sans",
+  "name": "Poppins Bold",
+  "licenseDir": "poppins"
+ },
+ {
+  "file": "inter",
+  "category": "sans",
+  "name": "Inter",
+  "licenseDir": "inter"
+ },
+ {
+  "file": "space_grotesk",
+  "category": "modern",
+  "name": "Space Grotesk",
+  "licenseDir": "spacegrotesk"
+ },
+ {
+  "file": "playfair_display",
+  "category": "serif",
+  "name": "Playfair Display",
+  "licenseDir": "playfairdisplay"
+ },
+ {
+  "file": "cormorant_garamond",
+  "category": "elegant",
+  "name": "Cormorant Garamond",
+  "licenseDir": "cormorantgaramond"
+ },
+ {
+  "file": "cinzel",
+  "category": "elegant",
+  "name": "Cinzel",
+  "licenseDir": "cinzel"
+ },
+ {
+  "file": "bebas_neue",
+  "category": "display",
+  "name": "Bebas Neue",
+  "licenseDir": "bebasneue"
+ },
+ {
+  "file": "anton",
+  "category": "display",
+  "name": "Anton",
+  "licenseDir": "anton"
+ },
+ {
+  "file": "abril_fatface",
+  "category": "display",
+  "name": "Abril Fatface",
+  "licenseDir": "abrilfatface"
+ },
+ {
+  "file": "righteous",
+  "category": "decorative",
+  "name": "Righteous",
+  "licenseDir": "righteous"
+ },
+ {
+  "file": "monoton",
+  "category": "decorative",
+  "name": "Monoton",
+  "licenseDir": "monoton"
+ },
+ {
+  "file": "lobster",
+  "category": "handwriting",
+  "name": "Lobster",
+  "licenseDir": "lobster"
+ },
+ {
+  "file": "pacifico",
+  "category": "handwriting",
+  "name": "Pacifico",
+  "licenseDir": "pacifico"
+ },
+ {
+  "file": "dancing_script",
+  "category": "handwriting",
+  "name": "Dancing Script",
+  "licenseDir": "dancingscript"
+ },
+ {
+  "file": "caveat",
+  "category": "handwriting",
+  "name": "Caveat",
+  "licenseDir": "caveat"
+ },
+ {
+  "file": "roboto_mono",
+  "category": "mono",
+  "name": "Roboto Mono",
+  "licenseDir": "robotomono"
+ },
+ {
+  "file": "orbitron",
+  "category": "modern",
+  "name": "Orbitron",
+  "licenseDir": "orbitron"
+ },
+ {
+  "file": "noto_sans_devanagari",
+  "category": "sans",
+  "name": "Noto Sans Devanagari",
+  "licenseDir": "notosansdevanagari"
+ }
+]

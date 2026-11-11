@@ -1,0 +1,38 @@
+{
+ "version": 1,
+ "id": "name_neon",
+ "name": "Neon name",
+ "w": 1080,
+ "h": 1080,
+ "background": {
+  "type": "solid",
+  "color": -16316913
+ },
+ "layers": [
+  {
+   "type": "text",
+   "id": "l1",
+   "name": "Name",
+   "text": "NEHA",
+   "font": "monoton",
+   "weight": 700,
+   "size": 260,
+   "color": -14494738,
+   "x": 540,
+   "y": 540,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0,
+   "glow": {
+    "c": -14494738,
+    "r": 46
+   }
+  }
+ ],
+ "created": 0,
+ "updated": 0,
+ "template": "name_neon"
+}

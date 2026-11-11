@@ -1,0 +1,94 @@
+{
+ "version": 1,
+ "id": "moti_bold",
+ "name": "Bold motivation",
+ "w": 1080,
+ "h": 1920,
+ "background": {
+  "type": "linear",
+  "gradient": {
+   "colors": [
+    -15656921,
+    -13554047
+   ],
+   "angle": 90
+  }
+ },
+ "layers": [
+  {
+   "type": "text",
+   "id": "l1",
+   "name": "Line 1",
+   "text": "NEVER",
+   "font": "anton",
+   "weight": 700,
+   "size": 320,
+   "color": -1,
+   "x": 540,
+   "y": 520,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 0.9,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  },
+  {
+   "type": "text",
+   "id": "l2",
+   "name": "Line 2",
+   "text": "GIVE",
+   "font": "anton",
+   "weight": 700,
+   "size": 320,
+   "color": -14494738,
+   "x": 540,
+   "y": 860,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 0.9,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  },
+  {
+   "type": "text",
+   "id": "l3",
+   "name": "Line 3",
+   "text": "UP",
+   "font": "anton",
+   "weight": 700,
+   "size": 320,
+   "color": -1,
+   "x": 540,
+   "y": 1200,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 0.9,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  },
+  {
+   "type": "text",
+   "id": "l4",
+   "name": "Tagline",
+   "text": "keep going",
+   "font": "caveat",
+   "weight": 700,
+   "size": 110,
+   "color": -1004548,
+   "x": 540,
+   "y": 1560,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  }
+ ],
+ "created": 0,
+ "updated": 0,
+ "template": "moti_bold"
+}

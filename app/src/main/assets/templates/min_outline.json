@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "id": "min_outline",
+ "name": "Outline word",
+ "w": 1080,
+ "h": 1080,
+ "background": {
+  "type": "solid",
+  "color": -16053489
+ },
+ "layers": [
+  {
+   "type": "text",
+   "id": "l1",
+   "name": "Word",
+   "text": "DESIGN",
+   "font": "bebas_neue",
+   "weight": 700,
+   "size": 340,
+   "color": -1,
+   "x": 540,
+   "y": 540,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0,
+   "outlineOnly": true,
+   "outline": {
+    "c": -1,
+    "w": 3
+   }
+  }
+ ],
+ "created": 0,
+ "updated": 0,
+ "template": "min_outline"
+}

@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "id": "event_party",
+ "name": "Party poster",
+ "w": 1080,
+ "h": 1920,
+ "background": {
+  "type": "linear",
+  "gradient": {
+   "colors": [
+    -8635667,
+    -2414729,
+    -680437
+   ],
+   "angle": 80
+  }
+ },
+ "layers": [
+  {
+   "type": "text",
+   "id": "l1",
+   "name": "Title",
+   "text": "NIGHT\nPARTY",
+   "font": "anton",
+   "weight": 700,
+   "size": 330,
+   "color": -1,
+   "x": 540,
+   "y": 560,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 0.9,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0,
+   "outline": {
+    "c": -15658735,
+    "w": 6
+   }
+  },
+  {
+   "type": "shape",
+   "id": "l2",
+   "name": "Strip",
+   "kind": "RECT",
+   "w": 1080,
+   "h": 120,
+   "x": 540,
+   "y": 1010,
+   "rot": 0,
+   "opacity": 1,
+   "radius": 32,
+   "fill": -15658735
+  },
+  {
+   "type": "text",
+   "id": "l3",
+   "name": "Date",
+   "text": "SAT · 21 DEC · 9 PM",
+   "font": "bebas_neue",
+   "weight": 700,
+   "size": 90,
+   "color": -7859,
+   "x": 540,
+   "y": 1010,
+   "align": "CENTER",
+   "ls": 0.1,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  },
+  {
+   "type": "text",
+   "id": "l4",
+   "name": "Place",
+   "text": "Skyline Rooftop",
+   "font": "dancing_script",
+   "weight": 700,
+   "size": 110,
+   "color": -1,
+   "x": 540,
+   "y": 1300,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  }
+ ],
+ "created": 0,
+ "updated": 0,
+ "template": "event_party"
+}

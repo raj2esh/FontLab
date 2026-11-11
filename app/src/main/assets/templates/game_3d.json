@@ -1,0 +1,44 @@
+{
+ "version": 1,
+ "id": "game_3d",
+ "name": "3D username",
+ "w": 1080,
+ "h": 1080,
+ "background": {
+  "type": "solid",
+  "color": -15658735
+ },
+ "layers": [
+  {
+   "type": "text",
+   "id": "l1",
+   "name": "Name",
+   "text": "NOVA",
+   "font": "righteous",
+   "weight": 700,
+   "size": 300,
+   "color": -139193,
+   "x": 540,
+   "y": 520,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0,
+   "depth": {
+    "c": -4959479,
+    "n": 14,
+    "dx": 4,
+    "dy": 4
+   },
+   "outline": {
+    "c": -8639214,
+    "w": 4
+   }
+  }
+ ],
+ "created": 0,
+ "updated": 0,
+ "template": "game_3d"
+}

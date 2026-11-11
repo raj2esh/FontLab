@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "id": "min_type",
+ "name": "Minimal type",
+ "w": 1080,
+ "h": 1080,
+ "background": {
+  "type": "solid",
+  "color": -328966
+ },
+ "layers": [
+  {
+   "type": "text",
+   "id": "l1",
+   "name": "Word",
+   "text": "less\nis more",
+   "font": "inter",
+   "weight": 300,
+   "size": 200,
+   "color": -15658735,
+   "x": 540,
+   "y": 520,
+   "align": "CENTER",
+   "ls": -0.04,
+   "line": 1.0,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  },
+  {
+   "type": "shape",
+   "id": "l2",
+   "name": "Dot",
+   "kind": "ELLIPSE",
+   "w": 40,
+   "h": 40,
+   "x": 800,
+   "y": 740,
+   "rot": 0,
+   "opacity": 1,
+   "radius": 32,
+   "fill": -45683
+  }
+ ],
+ "created": 0,
+ "updated": 0,
+ "template": "min_type"
+}

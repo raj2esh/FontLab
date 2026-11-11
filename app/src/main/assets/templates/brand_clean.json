@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "id": "brand_clean",
+ "name": "Clean wordmark",
+ "w": 1080,
+ "h": 540,
+ "background": {
+  "type": "solid",
+  "color": -1
+ },
+ "layers": [
+  {
+   "type": "text",
+   "id": "l1",
+   "name": "Brand",
+   "text": "northwind",
+   "font": "inter",
+   "weight": 800,
+   "size": 160,
+   "color": -15656921,
+   "x": 540,
+   "y": 230,
+   "align": "CENTER",
+   "ls": -0.03,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  },
+  {
+   "type": "text",
+   "id": "l2",
+   "name": "Tagline",
+   "text": "DESIGN · BUILD · SHIP",
+   "font": "space_grotesk",
+   "weight": 500,
+   "size": 34,
+   "color": -9735552,
+   "x": 540,
+   "y": 370,
+   "align": "CENTER",
+   "ls": 0.35,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  },
+  {
+   "type": "shape",
+   "id": "l3",
+   "name": "Dot",
+   "kind": "ELLIPSE",
+   "w": 34,
+   "h": 34,
+   "x": 905,
+   "y": 196,
+   "rot": 0,
+   "opacity": 1,
+   "radius": 32,
+   "fill": -8635667
+  }
+ ],
+ "created": 0,
+ "updated": 0,
+ "template": "brand_clean"
+}

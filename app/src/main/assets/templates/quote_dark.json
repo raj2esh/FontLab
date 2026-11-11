@@ -1,0 +1,72 @@
+{
+ "version": 1,
+ "id": "quote_dark",
+ "name": "Dark aesthetic quote",
+ "w": 1080,
+ "h": 1350,
+ "background": {
+  "type": "linear",
+  "gradient": {
+   "colors": [
+    -16053740,
+    -15069133
+   ],
+   "angle": 90
+  }
+ },
+ "layers": [
+  {
+   "type": "text",
+   "id": "l1",
+   "name": "Quote",
+   "text": "Stay hungry.\nStay humble.",
+   "font": "cormorant_garamond",
+   "weight": 500,
+   "size": 130,
+   "color": -921857,
+   "x": 540,
+   "y": 560,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 1.05,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  },
+  {
+   "type": "text",
+   "id": "l2",
+   "name": "Author",
+   "text": "— unknown",
+   "font": "dancing_script",
+   "weight": 600,
+   "size": 58,
+   "color": -5796870,
+   "x": 540,
+   "y": 900,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  },
+  {
+   "type": "shape",
+   "id": "l3",
+   "name": "Moon",
+   "kind": "ELLIPSE",
+   "w": 150,
+   "h": 150,
+   "x": 540,
+   "y": 230,
+   "rot": 0,
+   "opacity": 0.9,
+   "radius": 32,
+   "fill": -1004548
+  }
+ ],
+ "created": 0,
+ "updated": 0,
+ "template": "quote_dark"
+}

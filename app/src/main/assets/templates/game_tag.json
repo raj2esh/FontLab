@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "id": "game_tag",
+ "name": "Gamer tag",
+ "w": 1080,
+ "h": 1080,
+ "background": {
+  "type": "linear",
+  "gradient": {
+   "colors": [
+    -16644585,
+    -14804149
+   ],
+   "angle": 90
+  }
+ },
+ "layers": [
+  {
+   "type": "text",
+   "id": "l1",
+   "name": "Tag",
+   "text": "SH4DOW",
+   "font": "orbitron",
+   "weight": 900,
+   "size": 190,
+   "color": -5745161,
+   "x": 540,
+   "y": 500,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0,
+   "glow": {
+    "c": -5745161,
+    "r": 40
+   },
+   "outline": {
+    "c": -1,
+    "w": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "l2",
+   "name": "Clan",
+   "text": "[ ELITE ]",
+   "font": "orbitron",
+   "weight": 700,
+   "size": 60,
+   "color": -14494738,
+   "x": 540,
+   "y": 700,
+   "align": "CENTER",
+   "ls": 0.4,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  }
+ ],
+ "created": 0,
+ "updated": 0,
+ "template": "game_tag"
+}

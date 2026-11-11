@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "id": "quote_minimal",
+ "name": "Minimal quote",
+ "w": 1080,
+ "h": 1080,
+ "background": {
+  "type": "solid",
+  "color": -659482
+ },
+ "layers": [
+  {
+   "type": "text",
+   "id": "l1",
+   "name": "Quote",
+   "text": "The best way to predict\nthe future is to create it.",
+   "font": "playfair_display",
+   "weight": 600,
+   "size": 76,
+   "color": -15265265,
+   "x": 540,
+   "y": 500,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 1.25,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  },
+  {
+   "type": "shape",
+   "id": "l2",
+   "name": "Rule",
+   "kind": "RECT",
+   "w": 120,
+   "h": 6,
+   "x": 540,
+   "y": 740,
+   "rot": 0,
+   "opacity": 1,
+   "radius": 32,
+   "fill": -45683
+  },
+  {
+   "type": "text",
+   "id": "l3",
+   "name": "Author",
+   "text": "PETER DRUCKER",
+   "font": "poppins_regular",
+   "weight": 400,
+   "size": 34,
+   "color": -15265265,
+   "x": 540,
+   "y": 830,
+   "align": "CENTER",
+   "ls": 0.25,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  }
+ ],
+ "created": 0,
+ "updated": 0,
+ "template": "quote_minimal"
+}

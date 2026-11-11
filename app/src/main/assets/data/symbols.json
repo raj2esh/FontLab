@@ -1,0 +1,938 @@
+[
+ {
+  "category": "Aesthetic",
+  "items": [
+   {
+    "s": "✦",
+    "n": "sparkle four point"
+   },
+   {
+    "s": "✧",
+    "n": "sparkle outline"
+   },
+   {
+    "s": "★",
+    "n": "star"
+   },
+   {
+    "s": "☆",
+    "n": "star outline"
+   },
+   {
+    "s": "✨",
+    "n": "sparkles"
+   },
+   {
+    "s": "❀",
+    "n": "flower"
+   },
+   {
+    "s": "✿",
+    "n": "flower"
+   },
+   {
+    "s": "❁",
+    "n": "flower"
+   },
+   {
+    "s": "☾",
+    "n": "moon crescent"
+   },
+   {
+    "s": "☽",
+    "n": "moon"
+   },
+   {
+    "s": "♡",
+    "n": "heart outline"
+   },
+   {
+    "s": "❥",
+    "n": "heart"
+   },
+   {
+    "s": "✺",
+    "n": "burst"
+   },
+   {
+    "s": "✹",
+    "n": "star burst"
+   },
+   {
+    "s": "๑",
+    "n": "dot"
+   },
+   {
+    "s": "•",
+    "n": "bullet"
+   },
+   {
+    "s": "˚",
+    "n": "degree"
+   },
+   {
+    "s": "ೃ",
+    "n": "swirl"
+   },
+   {
+    "s": "༄",
+    "n": "wave"
+   },
+   {
+    "s": "☁",
+    "n": "cloud"
+   },
+   {
+    "s": "☂",
+    "n": "umbrella"
+   },
+   {
+    "s": "❝",
+    "n": "quote open"
+   },
+   {
+    "s": "❞",
+    "n": "quote close"
+   },
+   {
+    "s": "⌒",
+    "n": "arc"
+   },
+   {
+    "s": "°",
+    "n": "degree"
+   },
+   {
+    "s": "♪",
+    "n": "note"
+   },
+   {
+    "s": "♫",
+    "n": "notes"
+   },
+   {
+    "s": "⋆",
+    "n": "star small"
+   },
+   {
+    "s": "✶",
+    "n": "six point star"
+   },
+   {
+    "s": "❖",
+    "n": "diamond"
+   }
+  ]
+ },
+ {
+  "category": "Minimal",
+  "items": [
+   {
+    "s": "·",
+    "n": "middle dot"
+   },
+   {
+    "s": "—",
+    "n": "em dash"
+   },
+   {
+    "s": "–",
+    "n": "en dash"
+   },
+   {
+    "s": "|",
+    "n": "bar"
+   },
+   {
+    "s": "/",
+    "n": "slash"
+   },
+   {
+    "s": "\\",
+    "n": "backslash"
+   },
+   {
+    "s": "○",
+    "n": "circle"
+   },
+   {
+    "s": "●",
+    "n": "dot"
+   },
+   {
+    "s": "◦",
+    "n": "small circle"
+   },
+   {
+    "s": "□",
+    "n": "square"
+   },
+   {
+    "s": "■",
+    "n": "black square"
+   },
+   {
+    "s": "▫",
+    "n": "small square"
+   },
+   {
+    "s": "▪",
+    "n": "small black square"
+   },
+   {
+    "s": "△",
+    "n": "triangle"
+   },
+   {
+    "s": "▲",
+    "n": "black triangle"
+   },
+   {
+    "s": "▽",
+    "n": "down triangle"
+   },
+   {
+    "s": "◇",
+    "n": "diamond"
+   },
+   {
+    "s": "◆",
+    "n": "black diamond"
+   },
+   {
+    "s": "＋",
+    "n": "plus"
+   },
+   {
+    "s": "−",
+    "n": "minus"
+   },
+   {
+    "s": "×",
+    "n": "times"
+   },
+   {
+    "s": "÷",
+    "n": "divide"
+   },
+   {
+    "s": "…",
+    "n": "ellipsis"
+   },
+   {
+    "s": "§",
+    "n": "section"
+   },
+   {
+    "s": "¶",
+    "n": "paragraph"
+   }
+  ]
+ },
+ {
+  "category": "Gaming",
+  "items": [
+   {
+    "s": "☠",
+    "n": "skull"
+   },
+   {
+    "s": "⚔",
+    "n": "swords"
+   },
+   {
+    "s": "🗡",
+    "n": "dagger"
+   },
+   {
+    "s": "🛡",
+    "n": "shield"
+   },
+   {
+    "s": "⚡",
+    "n": "bolt"
+   },
+   {
+    "s": "🔥",
+    "n": "fire"
+   },
+   {
+    "s": "💀",
+    "n": "skull"
+   },
+   {
+    "s": "👑",
+    "n": "crown"
+   },
+   {
+    "s": "☢",
+    "n": "radiation"
+   },
+   {
+    "s": "☣",
+    "n": "biohazard"
+   },
+   {
+    "s": "✪",
+    "n": "star circle"
+   },
+   {
+    "s": "⌖",
+    "n": "target"
+   },
+   {
+    "s": "⚑",
+    "n": "flag"
+   },
+   {
+    "s": "♛",
+    "n": "queen"
+   },
+   {
+    "s": "♚",
+    "n": "king"
+   },
+   {
+    "s": "♞",
+    "n": "knight"
+   },
+   {
+    "s": "♜",
+    "n": "rook"
+   },
+   {
+    "s": "🎮",
+    "n": "controller"
+   },
+   {
+    "s": "🏆",
+    "n": "trophy"
+   },
+   {
+    "s": "💎",
+    "n": "gem"
+   },
+   {
+    "s": "⛧",
+    "n": "pentagram star"
+   },
+   {
+    "s": "⚜",
+    "n": "fleur"
+   },
+   {
+    "s": "☬",
+    "n": "khanda"
+   }
+  ]
+ },
+ {
+  "category": "Cute",
+  "items": [
+   {
+    "s": "♥",
+    "n": "heart"
+   },
+   {
+    "s": "💗",
+    "n": "growing heart"
+   },
+   {
+    "s": "💖",
+    "n": "sparkling heart"
+   },
+   {
+    "s": "🌸",
+    "n": "blossom"
+   },
+   {
+    "s": "🐾",
+    "n": "paw"
+   },
+   {
+    "s": "🐱",
+    "n": "cat"
+   },
+   {
+    "s": "🐰",
+    "n": "rabbit"
+   },
+   {
+    "s": "🌈",
+    "n": "rainbow"
+   },
+   {
+    "s": "🍓",
+    "n": "strawberry"
+   },
+   {
+    "s": "🍒",
+    "n": "cherry"
+   },
+   {
+    "s": "🧸",
+    "n": "teddy"
+   },
+   {
+    "s": "🎀",
+    "n": "ribbon"
+   },
+   {
+    "s": "⭐",
+    "n": "star"
+   },
+   {
+    "s": "🌙",
+    "n": "moon"
+   },
+   {
+    "s": "☺",
+    "n": "smile"
+   },
+   {
+    "s": "ʕ•ᴥ•ʔ",
+    "n": "bear face"
+   },
+   {
+    "s": "(◕‿◕)",
+    "n": "happy face"
+   },
+   {
+    "s": "(｡♥‿♥｡)",
+    "n": "love face"
+   },
+   {
+    "s": "ฅ^•ﻌ•^ฅ",
+    "n": "cat face"
+   },
+   {
+    "s": "ᵔᴥᵔ",
+    "n": "dog face"
+   },
+   {
+    "s": "✿◕ ‿ ◕✿",
+    "n": "flower face"
+   }
+  ]
+ },
+ {
+  "category": "Professional",
+  "items": [
+   {
+    "s": "©",
+    "n": "copyright"
+   },
+   {
+    "s": "®",
+    "n": "registered"
+   },
+   {
+    "s": "™",
+    "n": "trademark"
+   },
+   {
+    "s": "№",
+    "n": "number"
+   },
+   {
+    "s": "§",
+    "n": "section"
+   },
+   {
+    "s": "¶",
+    "n": "paragraph"
+   },
+   {
+    "s": "†",
+    "n": "dagger"
+   },
+   {
+    "s": "‡",
+    "n": "double dagger"
+   },
+   {
+    "s": "•",
+    "n": "bullet"
+   },
+   {
+    "s": "✓",
+    "n": "check"
+   },
+   {
+    "s": "✔",
+    "n": "heavy check"
+   },
+   {
+    "s": "✗",
+    "n": "cross"
+   },
+   {
+    "s": "✘",
+    "n": "heavy cross"
+   },
+   {
+    "s": "→",
+    "n": "right arrow"
+   },
+   {
+    "s": "←",
+    "n": "left arrow"
+   },
+   {
+    "s": "↑",
+    "n": "up arrow"
+   },
+   {
+    "s": "↓",
+    "n": "down arrow"
+   },
+   {
+    "s": "€",
+    "n": "euro"
+   },
+   {
+    "s": "£",
+    "n": "pound"
+   },
+   {
+    "s": "¥",
+    "n": "yen"
+   },
+   {
+    "s": "₹",
+    "n": "rupee"
+   },
+   {
+    "s": "$",
+    "n": "dollar"
+   },
+   {
+    "s": "¢",
+    "n": "cent"
+   },
+   {
+    "s": "°",
+    "n": "degree"
+   },
+   {
+    "s": "%",
+    "n": "percent"
+   },
+   {
+    "s": "‰",
+    "n": "per mille"
+   },
+   {
+    "s": "@",
+    "n": "at"
+   },
+   {
+    "s": "#",
+    "n": "hash"
+   },
+   {
+    "s": "&",
+    "n": "ampersand"
+   }
+  ]
+ },
+ {
+  "category": "Mathematical",
+  "items": [
+   {
+    "s": "±",
+    "n": "plus minus"
+   },
+   {
+    "s": "∓",
+    "n": "minus plus"
+   },
+   {
+    "s": "×",
+    "n": "times"
+   },
+   {
+    "s": "÷",
+    "n": "divide"
+   },
+   {
+    "s": "≠",
+    "n": "not equal"
+   },
+   {
+    "s": "≈",
+    "n": "approx"
+   },
+   {
+    "s": "≡",
+    "n": "identical"
+   },
+   {
+    "s": "≤",
+    "n": "less equal"
+   },
+   {
+    "s": "≥",
+    "n": "greater equal"
+   },
+   {
+    "s": "∞",
+    "n": "infinity"
+   },
+   {
+    "s": "√",
+    "n": "root"
+   },
+   {
+    "s": "∛",
+    "n": "cube root"
+   },
+   {
+    "s": "∑",
+    "n": "sum"
+   },
+   {
+    "s": "∏",
+    "n": "product"
+   },
+   {
+    "s": "∫",
+    "n": "integral"
+   },
+   {
+    "s": "∂",
+    "n": "partial"
+   },
+   {
+    "s": "∆",
+    "n": "delta"
+   },
+   {
+    "s": "∇",
+    "n": "nabla"
+   },
+   {
+    "s": "π",
+    "n": "pi"
+   },
+   {
+    "s": "θ",
+    "n": "theta"
+   },
+   {
+    "s": "λ",
+    "n": "lambda"
+   },
+   {
+    "s": "μ",
+    "n": "mu"
+   },
+   {
+    "s": "Ω",
+    "n": "omega"
+   },
+   {
+    "s": "α",
+    "n": "alpha"
+   },
+   {
+    "s": "β",
+    "n": "beta"
+   },
+   {
+    "s": "γ",
+    "n": "gamma"
+   },
+   {
+    "s": "∈",
+    "n": "element"
+   },
+   {
+    "s": "∉",
+    "n": "not element"
+   },
+   {
+    "s": "⊂",
+    "n": "subset"
+   },
+   {
+    "s": "∪",
+    "n": "union"
+   },
+   {
+    "s": "∩",
+    "n": "intersection"
+   },
+   {
+    "s": "∀",
+    "n": "for all"
+   },
+   {
+    "s": "∃",
+    "n": "exists"
+   },
+   {
+    "s": "∴",
+    "n": "therefore"
+   },
+   {
+    "s": "∵",
+    "n": "because"
+   },
+   {
+    "s": "⇒",
+    "n": "implies"
+   },
+   {
+    "s": "⇔",
+    "n": "iff"
+   },
+   {
+    "s": "½",
+    "n": "half"
+   },
+   {
+    "s": "⅓",
+    "n": "third"
+   },
+   {
+    "s": "¼",
+    "n": "quarter"
+   },
+   {
+    "s": "²",
+    "n": "squared"
+   },
+   {
+    "s": "³",
+    "n": "cubed"
+   }
+  ]
+ },
+ {
+  "category": "Decorative",
+  "items": [
+   {
+    "s": "【】",
+    "n": "lenticular brackets"
+   },
+   {
+    "s": "「」",
+    "n": "corner brackets"
+   },
+   {
+    "s": "『』",
+    "n": "white corner brackets"
+   },
+   {
+    "s": "〔〕",
+    "n": "tortoise brackets"
+   },
+   {
+    "s": "《》",
+    "n": "double angle"
+   },
+   {
+    "s": "〈〉",
+    "n": "angle"
+   },
+   {
+    "s": "❨❩",
+    "n": "ornament parens"
+   },
+   {
+    "s": "❪❫",
+    "n": "ornament parens"
+   },
+   {
+    "s": "⟦⟧",
+    "n": "white square brackets"
+   },
+   {
+    "s": "⦅⦆",
+    "n": "white parens"
+   },
+   {
+    "s": "━━━━━━",
+    "n": "heavy line"
+   },
+   {
+    "s": "═════",
+    "n": "double line"
+   },
+   {
+    "s": "┈┈┈┈┈",
+    "n": "dotted line"
+   },
+   {
+    "s": "• • • • •",
+    "n": "dots"
+   },
+   {
+    "s": "✦ ✦ ✦",
+    "n": "sparkle row"
+   },
+   {
+    "s": "❖ ❖ ❖",
+    "n": "diamond row"
+   },
+   {
+    "s": "· · · ✦ · · ·",
+    "n": "centered sparkle"
+   },
+   {
+    "s": "—— ✦ ——",
+    "n": "divider sparkle"
+   },
+   {
+    "s": "⋆｡°✩",
+    "n": "sparkle trail"
+   },
+   {
+    "s": "꧁꧂",
+    "n": "ornament"
+   },
+   {
+    "s": "❦",
+    "n": "leaf"
+   },
+   {
+    "s": "❧",
+    "n": "rotated leaf"
+   },
+   {
+    "s": "☙",
+    "n": "reversed leaf"
+   },
+   {
+    "s": "✠",
+    "n": "maltese"
+   },
+   {
+    "s": "♔",
+    "n": "white king"
+   },
+   {
+    "s": "♕",
+    "n": "white queen"
+   },
+   {
+    "s": "⚝",
+    "n": "outlined star"
+   },
+   {
+    "s": "⌘",
+    "n": "command"
+   },
+   {
+    "s": "☸",
+    "n": "wheel"
+   },
+   {
+    "s": "❂",
+    "n": "sun"
+   }
+  ]
+ },
+ {
+  "category": "Arrows & Stars",
+  "items": [
+   {
+    "s": "➜",
+    "n": "arrow"
+   },
+   {
+    "s": "➤",
+    "n": "arrowhead"
+   },
+   {
+    "s": "➔",
+    "n": "arrow"
+   },
+   {
+    "s": "⟶",
+    "n": "long arrow"
+   },
+   {
+    "s": "↦",
+    "n": "maps to"
+   },
+   {
+    "s": "↩",
+    "n": "return"
+   },
+   {
+    "s": "↪",
+    "n": "return right"
+   },
+   {
+    "s": "⇨",
+    "n": "white arrow"
+   },
+   {
+    "s": "➥",
+    "n": "curved arrow"
+   },
+   {
+    "s": "★",
+    "n": "star"
+   },
+   {
+    "s": "✯",
+    "n": "pinwheel star"
+   },
+   {
+    "s": "✰",
+    "n": "shadowed star"
+   },
+   {
+    "s": "✩",
+    "n": "outlined star"
+   },
+   {
+    "s": "✫",
+    "n": "open star"
+   },
+   {
+    "s": "✬",
+    "n": "black center star"
+   },
+   {
+    "s": "✭",
+    "n": "outlined black star"
+   },
+   {
+    "s": "✮",
+    "n": "heavy outlined star"
+   },
+   {
+    "s": "❄",
+    "n": "snowflake"
+   },
+   {
+    "s": "☀",
+    "n": "sun"
+   },
+   {
+    "s": "☼",
+    "n": "sun"
+   },
+   {
+    "s": "♠",
+    "n": "spade"
+   },
+   {
+    "s": "♣",
+    "n": "club"
+   },
+   {
+    "s": "♦",
+    "n": "diamond"
+   },
+   {
+    "s": "♥",
+    "n": "heart"
+   }
+  ]
+ }
+]

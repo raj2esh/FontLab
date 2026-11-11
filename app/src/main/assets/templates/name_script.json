@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "id": "name_script",
+ "name": "Script name",
+ "w": 1080,
+ "h": 1080,
+ "background": {
+  "type": "linear",
+  "gradient": {
+   "colors": [
+    -14804149,
+    -8185789
+   ],
+   "angle": 60
+  }
+ },
+ "layers": [
+  {
+   "type": "text",
+   "id": "l1",
+   "name": "Name",
+   "text": "Aarav",
+   "font": "pacifico",
+   "weight": 700,
+   "size": 250,
+   "color": -1,
+   "x": 540,
+   "y": 520,
+   "align": "CENTER",
+   "ls": 0,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0,
+   "glow": {
+    "c": -1004548,
+    "r": 36
+   },
+   "shadow": {
+    "c": -2013265920,
+    "dx": 0,
+    "dy": 8,
+    "b": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "l2",
+   "name": "Subtitle",
+   "text": "creative",
+   "font": "poppins_regular",
+   "weight": 400,
+   "size": 44,
+   "color": -1004548,
+   "x": 540,
+   "y": 720,
+   "align": "CENTER",
+   "ls": 0.6,
+   "line": 1.1,
+   "rot": 0,
+   "opacity": 1,
+   "box": 0
+  }
+ ],
+ "created": 0,
+ "updated": 0,
+ "template": "name_script"
+}

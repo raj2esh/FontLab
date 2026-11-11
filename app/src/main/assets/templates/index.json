@@ -1,0 +1,110 @@
+[
+ {
+  "id": "quote_minimal",
+  "category": "Quotes",
+  "name": "Minimal quote",
+  "file": "quote_minimal.json"
+ },
+ {
+  "id": "quote_dark",
+  "category": "Quotes",
+  "name": "Dark aesthetic quote",
+  "file": "quote_dark.json"
+ },
+ {
+  "id": "quote_gradient",
+  "category": "Quotes",
+  "name": "Gradient quote",
+  "file": "quote_gradient.json"
+ },
+ {
+  "id": "quote_editorial",
+  "category": "Quotes",
+  "name": "Editorial quote",
+  "file": "quote_editorial.json"
+ },
+ {
+  "id": "moti_bold",
+  "category": "Motivational",
+  "name": "Bold motivation",
+  "file": "moti_bold.json"
+ },
+ {
+  "id": "moti_sunrise",
+  "category": "Motivational",
+  "name": "Sunrise",
+  "file": "moti_sunrise.json"
+ },
+ {
+  "id": "social_launch",
+  "category": "Social posts",
+  "name": "Launch announcement",
+  "file": "social_launch.json"
+ },
+ {
+  "id": "social_sale",
+  "category": "Social posts",
+  "name": "Sale post",
+  "file": "social_sale.json"
+ },
+ {
+  "id": "name_script",
+  "category": "Personal names",
+  "name": "Script name",
+  "file": "name_script.json"
+ },
+ {
+  "id": "name_neon",
+  "category": "Personal names",
+  "name": "Neon name",
+  "file": "name_neon.json"
+ },
+ {
+  "id": "brand_mono",
+  "category": "Business branding",
+  "name": "Monogram badge",
+  "file": "brand_mono.json"
+ },
+ {
+  "id": "brand_clean",
+  "category": "Business branding",
+  "name": "Clean wordmark",
+  "file": "brand_clean.json"
+ },
+ {
+  "id": "game_tag",
+  "category": "Gaming names",
+  "name": "Gamer tag",
+  "file": "game_tag.json"
+ },
+ {
+  "id": "game_3d",
+  "category": "Gaming names",
+  "name": "3D username",
+  "file": "game_3d.json"
+ },
+ {
+  "id": "event_party",
+  "category": "Event posters",
+  "name": "Party poster",
+  "file": "event_party.json"
+ },
+ {
+  "id": "event_elegant",
+  "category": "Event posters",
+  "name": "Elegant invitation",
+  "file": "event_elegant.json"
+ },
+ {
+  "id": "min_type",
+  "category": "Minimal typography",
+  "name": "Minimal type",
+  "file": "min_type.json"
+ },
+ {
+  "id": "min_outline",
+  "category": "Minimal typography",
+  "name": "Outline word",
+  "file": "min_outline.json"
+ }
+]
